@@ -1,0 +1,70 @@
+{
+  "base_url": "http://13.200.185.1/c/kingshuk-0d6041",
+  "max_rps_cap": 50,
+  "metrics_before": {
+    "status": 200,
+    "latency_ms": 249.46,
+    "error": null,
+    "body": "{\"window_seconds\":60,\"requests\":1,\"errors_5xx\":0,\"p50_ms\":3.9,\"p95_ms\":3.9,\"orders_in_flight\":0,\"version\":\"1.0\"}"
+  },
+  "step_results": [
+    {
+      "target_rps": 10,
+      "duration_sec": 20,
+      "actual_elapsed_sec": 20.04,
+      "total_requests": 201,
+      "actual_rps": 10.03,
+      "status_counts": {
+        "401": 67,
+        "200": 134
+      },
+      "error_count": 0,
+      "sample_errors": [],
+      "avg_latency_ms": 42.16,
+      "median_latency_ms": 33.6,
+      "p95_latency_ms": 87.75,
+      "max_latency_ms": 101.41
+    },
+    {
+      "target_rps": 25,
+      "duration_sec": 20,
+      "actual_elapsed_sec": 20.02,
+      "total_requests": 501,
+      "actual_rps": 25.02,
+      "status_counts": {
+        "401": 167,
+        "200": 334
+      },
+      "error_count": 0,
+      "sample_errors": [],
+      "avg_latency_ms": 61.65,
+      "median_latency_ms": 36.8,
+      "p95_latency_ms": 183.54,
+      "max_latency_ms": 585.38
+    },
+    {
+      "target_rps": 40,
+      "duration_sec": 20,
+      "actual_elapsed_sec": 20.04,
+      "total_requests": 801,
+      "actual_rps": 39.98,
+      "status_counts": {
+        "200": 475,
+        "401": 235,
+        "429": 91
+      },
+      "error_count": 0,
+      "sample_errors": [],
+      "avg_latency_ms": 43.84,
+      "median_latency_ms": 34.13,
+      "p95_latency_ms": 90.25,
+      "max_latency_ms": 132.26
+    }
+  ],
+  "metrics_after": {
+    "status": 200,
+    "latency_ms": 30.27,
+    "error": null,
+    "body": "{\"window_seconds\":60,\"requests\":1899,\"errors_5xx\":0,\"p50_ms\":1.0,\"p95_ms\":3.8,\"orders_in_flight\":0,\"version\":\"1.0\"}"
+  }
+}
