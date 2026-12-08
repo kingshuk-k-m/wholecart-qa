@@ -1,0 +1,19 @@
+{
+  "name": "wholecart-qa-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-command API, UI, and Regression test suite for WholeCart QA assessment",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:all": "npx playwright test",
+    "test:api": "npx playwright test tests/api",
+    "test:ui": "npx playwright test tests/ui",
+    "test:regression": "npx playwright test --grep @regression",
+    "test:report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
